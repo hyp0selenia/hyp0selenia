@@ -1,4 +1,4 @@
-## Hi there 🕊️
+## 你好，新世界！ 🕊️
 - 🕊️ O columbula mea 🕊️
 - 🕊️ Splendeat fenestra, adsint somnia flora 🕊️
 - 🕊️ O cara filia lunae 🕊️
